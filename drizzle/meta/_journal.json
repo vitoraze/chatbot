@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761199389203,
+      "tag": "0000_bumpy_polaris",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761199415191,
+      "tag": "0001_wonderful_sleeper",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1761203164347,
+      "tag": "0002_same_siren",
+      "breakpoints": true
+    }
+  ]
+}
